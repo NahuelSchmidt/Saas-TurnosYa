@@ -1,45 +1,41 @@
-# TurnosYa - Sistema de Gestión de Citas Multi-Negocio
+<div align="center">
 
-Esta es una plataforma completa para que profesionales y negocios gestionen sus turnos, servicios y clientes de forma independiente. Construida con Next.js 15, Tailwind CSS y Firebase.
+# TurnosYa (early version of Turnify)
 
-## Características Principales
+Multi-business appointment booking platform. This repo is the first version of what became Turnify.
 
-- **Multi-Tenant**: Cada negocio tiene su propio ID y link de reserva único.
-- **Gestión de Servicios**: Configura nombres, precios y duraciones.
-- **Gestión de Profesionales**: Administra tu equipo de trabajo.
-- **Reserva en Tiempo Real**: Los clientes pueden agendar turnos basados en la disponibilidad real.
-- **Dashboard de Administración**: Visualiza agendas, estadísticas y ajustes de negocio.
+<a href="https://www.turnify.pro/"><img src="https://img.shields.io/badge/Live_demo-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo"/></a> <img src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase"/> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/> 
 
-## Cómo levantar el servidor localmente
+<img src="docs/preview.jpg" alt="TurnosYa (early version of Turnify) preview" width="820"/>
 
-Si has exportado este código, sigue estos pasos para ejecutarlo en tu máquina:
+</div>
 
-### 1. Requisitos Previos
-- Tener instalado [Node.js](https://nodejs.org/) (versión 18 o superior).
-- Tener una cuenta de [Firebase](https://firebase.google.com/) (opcional si ya usas la configuración incluida).
+## About
 
-### 2. Instalación
-En la raíz del proyecto, ejecuta el siguiente comando para instalar todas las dependencias necesarias:
+Every business gets its own booking link. Clients pick a service, a professional and a free slot; the business manages its schedule from a dashboard. The product evolved into [Turnify](https://www.turnify.pro/) (screenshot above), now with Mercado Pago deposits and WhatsApp confirmations and reminders.
+
+## Features
+
+- **Multi-tenant:** each business has its own ID and public booking link
+- **Services:** name, price and duration
+- **Professionals:** team members and their availability
+- **Real-time booking** based on actual availability
+- **Dashboard:** schedule, stats and business settings
+- **Super admin** panel for the platform
+
+## Tech stack
+
+- Next.js 15 (App Router) + TypeScript
+- Firebase: Firestore, Auth, security rules
+- Tailwind CSS + shadcn/ui
+
+## Getting started
+
 ```bash
 npm install
+npm run dev   # http://localhost:9002
 ```
 
-### 3. Ejecución
-Inicia el servidor de desarrollo:
-```bash
-npm run dev
-```
-El servidor se iniciará en [http://localhost:9002](http://localhost:9002).
+## Author
 
-## Estructura del Proyecto
-
-- `src/app`: Rutas y páginas de la aplicación (App Router).
-- `src/components`: Componentes de UI (usando ShadCN).
-- `src/hooks`: Lógica personalizada para interactuar con Firebase (servicios, profesionales, turnos).
-- `src/firebase`: Configuración y proveedores de Firebase.
-
-## Despliegue
-
-Este proyecto está preparado para ser desplegado en **Firebase App Hosting**. 
-
-Para producción, asegúrate de configurar las variables de entorno de Firebase en tu proyecto de Google Cloud.
+Built by **Nahuel Schmidt**, full-stack developer · [Portfolio](https://portfolio-nahuelschmidt.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nahuel-schmidt-a248a426a/)
